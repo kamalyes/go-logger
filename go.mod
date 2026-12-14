@@ -6,7 +6,7 @@ require (
 	github.com/kamalyes/go-toolbox v0.19.4
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel/trace v1.45.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	gopkg.in/yaml.v3 v3.0.1
 )
 
